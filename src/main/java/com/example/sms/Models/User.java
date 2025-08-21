@@ -39,7 +39,7 @@ public class User {
     private String phoneNumber;
 
     @Column(name = "photo")
-    private byte[] photo;
+    private String photo;
 
     @Column(name = "national_id", unique = true)
     private String nationalId;
@@ -69,7 +69,7 @@ public class User {
     }
 
     public User(Role role, String firstName, String middleName, String lastName, String gender,
-                String address, Date birthDate, String phoneNumber, byte[] photo,
+                String address, Date birthDate, String phoneNumber, String photo,
                 String nationalId, Boolean isDeleted, Date joinedOn, Date leftOn) {
         this.role = role;
         this.firstName = firstName;
@@ -160,11 +160,11 @@ public class User {
         this.phoneNumber = phoneNumber;
     }
 
-    public byte[] getPhoto() {
+    public String getPhoto() {
         return photo;
     }
 
-    public void setPhoto(byte[] photo) {
+    public void setPhoto(String photo) {
         this.photo = photo;
     }
 
